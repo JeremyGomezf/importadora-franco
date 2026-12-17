@@ -124,9 +124,12 @@
         <button class="it__rm" type="button" data-remove="${esc(p.c)}">Quitar</button></div>
         <div class="qty" data-code="${esc(p.c)}"><button type="button" data-step="-1" aria-label="Quitar uno">−</button><span>${k}</span><button type="button" data-step="1" aria-label="Agregar uno">+</button></div>
       </div>`).join('') : '<p class="empty">Todavía no agregas productos.</p>';
+    const datos = $('#nom').value.trim() && $('#ciu').value.trim();
+    const ok = items.length > 0 && Boolean(datos);
     const send = $('#send');
-    send.href = items.length ? `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(buildMessage(items, total))}` : '#';
-    send.setAttribute('aria-disabled', items.length ? 'false' : 'true');
+    send.href = ok ? `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(buildMessage(items, total))}` : '#';
+    send.setAttribute('aria-disabled', ok ? 'false' : 'true');
+    $('#need').hidden = !items.length || Boolean(datos);
   }
 
   function openPane(on) {

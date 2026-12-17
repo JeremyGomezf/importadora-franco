@@ -154,4 +154,6 @@ button { cursor: pointer; }
 .pane__fm textarea { min-height: 60px; resize: vertical; }
 #send[aria-disabled="true"] { opacity: .45; pointer-events: none; }
 .pane__note { font-size: 12px; color: var(--mut); text-align: center; }
+.pane__need { font-size: 13px; color: #c0392b; text-align: center; font-weight: 600; }
+.pane__need[hidden] { display: none; }
 .pane__clear { border: 0; background: none; color: var(--mut); text-decoration: underline; font-size: 14px; align-self: center; min-height: 36px; }

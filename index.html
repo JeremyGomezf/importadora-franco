@@ -133,10 +133,11 @@
     <div class="pane__list" id="list"></div>
     <form class="pane__fm" id="fm">
       <p class="pane__tot"><span>Total referencial<small>USD, más IVA</small></span><b id="tot">$ 0,00</b></p>
-      <label><span class="sr">Nombre o negocio</span><input id="nom" placeholder="Tu nombre o negocio (opcional)" autocomplete="name"></label>
-      <label><span class="sr">Ciudad</span><input id="ciu" placeholder="Ciudad (opcional)" autocomplete="address-level2"></label>
+      <label><span class="sr">Nombre o negocio</span><input id="nom" placeholder="Tu nombre o negocio *" autocomplete="name" required></label>
+      <label><span class="sr">Ciudad</span><input id="ciu" placeholder="Ciudad *" autocomplete="address-level2" required></label>
       <label><span class="sr">Comentario</span><textarea id="obs" placeholder="Comentario (opcional)"></textarea></label>
       <a class="btn btn--wa btn--full" id="send" href="#" rel="noopener" aria-disabled="true">Enviar cotización por WhatsApp</a>
+      <p class="pane__need" id="need" hidden>Escribe tu nombre y ciudad para enviar la cotización.</p>
       <p class="pane__note">Se abre WhatsApp con tu lista para enviarla al +593 98 137 6184.</p>
       <button class="pane__clear" id="clear" type="button">Vaciar lista</button>
     </form>
