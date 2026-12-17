@@ -202,6 +202,6 @@
     renderLines(); renderChips(); renderCatalog(); renderCart(); injectStructuredData();
     try { if (location.hash) document.querySelector(location.hash)?.scrollIntoView(); } catch { /* hash invalido */ }
   }).catch(() => {
-    $('#res').textContent = 'No se pudo cargar el catálogo. Recarga la página o escríbenos por WhatsApp al +593 98 137 6184.';
+    $('#res').textContent = 'No se pudo cargar el catálogo. Recarga la página o escríbenos por WhatsApp.';
   });
 })();
