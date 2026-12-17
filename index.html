@@ -94,9 +94,6 @@
         <span class="sr">Buscar productos</span>
         <input id="q" type="search" placeholder="Buscar: EC-13, dorado, mezcladora…" autocomplete="off">
       </label>
-      <button class="cart-btn" id="cartBtn" type="button" aria-controls="pane">
-        <span>Mi cotización</span><b id="cnt">0</b>
-      </button>
     </div>
     <div class="tools__chips" id="chips" role="toolbar" aria-label="Filtrar por línea"></div>
   </div>
@@ -108,7 +105,11 @@
   </main>
 
   <footer class="foot">
-    <svg class="foot__waves" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 12c100 0 100 14 200 14S300 12 400 12s100 14 200 14 100-14 200-14 100 14 200 14 100-14 200-14" fill="none" stroke="#0e4f2e" stroke-width="7"/><path d="M0 30c100 0 100 10 200 10s100-10 200-10 100 10 200 10 100-10 200-10 100 10 200 10 100-10 200-10" fill="none" stroke="#9a9a9a" stroke-width="7"/></svg>
+    <svg class="foot__wave" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 58C180 106 360 112 540 82S900 6 1080 18s270 62 360 70" fill="none" stroke="#9a9a9a" stroke-width="7"/>
+      <path d="M0 78C180 126 360 132 540 102S900 26 1080 38s270 62 360 70" fill="none" stroke="#0e4f2e" stroke-width="7"/>
+      <path d="M0 98C180 146 360 152 540 122S900 46 1080 58s270 62 360 70V140H0Z" fill="#05abec"/>
+    </svg>
     <div class="foot__in">
       <img src="assets/img/logo-blanco.png" width="900" height="259" alt="Importadora Franco" loading="lazy">
       <div>
@@ -136,7 +137,7 @@
       <label><span class="sr">Ciudad</span><input id="ciu" placeholder="Ciudad (opcional)" autocomplete="address-level2"></label>
       <label><span class="sr">Comentario</span><textarea id="obs" placeholder="Comentario (opcional)"></textarea></label>
       <a class="btn btn--wa btn--full" id="send" href="#" rel="noopener" aria-disabled="true">Enviar cotización por WhatsApp</a>
-      <p class="pane__note">Se abre WhatsApp con tu lista lista para enviar al +593 98 137 6184.</p>
+      <p class="pane__note">Se abre WhatsApp con tu lista para enviarla al +593 98 137 6184.</p>
       <button class="pane__clear" id="clear" type="button">Vaciar lista</button>
     </form>
   </aside>

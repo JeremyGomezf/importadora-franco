@@ -114,7 +114,6 @@
     const items = cartItems();
     const count = items.reduce((a, [, k]) => a + k, 0);
     const total = items.reduce((a, [p, k]) => a + (p.p || 0) * k, 0);
-    $('#cnt').textContent = count;
     $('#fabN').textContent = count;
     $('#fab').hidden = count === 0 || $('#pane').classList.contains('on');
     $('#tot').textContent = money(total);
@@ -178,7 +177,6 @@
     else if (b.dataset.cat) { filterCat = b.dataset.cat; renderChips(); renderCatalog(); $('#catalogo').scrollIntoView({ block: 'start' }); }
     else if (b.dataset.line && filterCat !== 'all') { filterCat = 'all'; renderChips(); renderCatalog(); }
   });
-  $('#cartBtn').addEventListener('click', () => openPane(true));
   $('#fab').addEventListener('click', () => openPane(true));
   $('#x').addEventListener('click', () => openPane(false));
   $('#ov').addEventListener('click', () => openPane(false));
