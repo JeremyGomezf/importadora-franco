@@ -1,0 +1,44 @@
+[
+ {
+  "k": "cocina",
+  "n": "Llaves de cocina",
+  "d": "Llaves para pared y mesón: flexibles de colores, tipo cascada y para mesón de solo agua fría, y mezcladoras y monocomandos extraíbles de agua fría y caliente.",
+  "ic": "EC-08D"
+ },
+ {
+  "k": "lavamano",
+  "n": "Llaves de lavamanos",
+  "d": "Llaves de lavamanos de solo agua fría y mezcladoras de agua fría y caliente, bajas y altas, en cromado, negro, gris, dorado, oro rosa y otros acabados.",
+  "ic": "EC-01C"
+ },
+ {
+  "k": "lavaplatos",
+  "n": "Lavaplatos",
+  "d": "Lavaplatos de acero: de un pozo, con llave tipo cascada y modelos inteligentes, en gris, negro y dorado.",
+  "ic": "EC-22B"
+ },
+ {
+  "k": "lavamanos_bano",
+  "n": "Lavamanos de baño",
+  "d": "Lavamanos de baño redondos, ovalados, rectangulares y marmoleados. Cada ficha indica sus medidas.",
+  "ic": "ECU-09"
+ },
+ {
+  "k": "push",
+  "n": "Push y desagües",
+  "d": "Push con y sin rebosadera, redondos y cuadrados, para lavamanos.",
+  "ic": "EC-43D"
+ },
+ {
+  "k": "ducha",
+  "n": "Duchas y grifería de baño",
+  "d": "Duchas de teléfono, regaderas, llaves angulares, llaves y mezcladoras para ducha y kits de ducha.",
+  "ic": "EC-39C"
+ },
+ {
+  "k": "rejilla",
+  "n": "Rejillas de piso",
+  "d": "Rejillas de piso ranuradas, invisibles, click clack y de doble propósito, desde 10 × 10 hasta 60 × 10 cm.",
+  "ic": "EC-59C"
+ }
+]

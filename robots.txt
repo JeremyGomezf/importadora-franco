@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jeremygomezf.github.io/importadora-franco/sitemap.xml

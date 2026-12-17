@@ -1,0 +1,12 @@
+{
+  "name": "Importadora Franco",
+  "short_name": "Franco",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#05abec",
+  "icons": [
+    { "src": "assets/img/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "assets/img/favicon.png", "sizes": "64x64", "type": "image/png" }
+  ]
+}
